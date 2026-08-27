@@ -1,4 +1,4 @@
-![Joel Wheatley](headshot.jpg)
+![Joel Wheatley](Headshot.jpg)
 
 # Joel Wheatley
 
