@@ -21,6 +21,8 @@ env/
 Thumbs.db
 
 # Data files
-.csv
-.xlsx
-.parquet
+*.csv
+*.xlsx
+*.parquet
+*.json
+*.jsonl
