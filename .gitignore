@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and local environment variables
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Local/editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data files
+.csv
+.xlsx
+.parquet
