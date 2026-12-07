@@ -1,0 +1,7 @@
+pandas
+pyarrow
+scikit-learn>=1.2
+matplotlib
+xgboost>=2.0
+joblib
+streamlit>=1.32

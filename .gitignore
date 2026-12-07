@@ -26,3 +26,14 @@ Thumbs.db
 *.parquet
 *.json
 *.jsonl
+
+# Local presentation drafts
+/EDA Presentation_draft.pptx
+/docs/EDA Presentation.pptx
+
+# Local chart outputs
+/notebooks/Charts/
+/notebooks/age_distribution.png
+/notebooks/elevation_distribution.png
+/notebooks/race_distribution.png
+/notebooks/DNF_BY_AGE
